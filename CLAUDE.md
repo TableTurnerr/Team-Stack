@@ -1,3 +1,5 @@
+> **This repository is retired (2026-12-24).** crmdb is deprecated: never build on it. See README.md.
+
 # CLAUDE.md
 
 Guidance for Claude Code when working in this repository (Tableturnerr CRM monorepo).

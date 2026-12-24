@@ -1,3 +1,11 @@
+> **Retired on 2026-12-24.** Do not build on or install anything from this repository.
+>
+> - **Call agent (Local CRM Agent):** replaced by browser calling in coms.
+> - **Lead Scraper extension:** replaced by the scraper agents in coms.
+> - **crmdb (PocketBase), the old CRM dashboard, the Zoom bridge and the bots that use them:** deprecated. crmdb is offline.
+>
+> The hub for all internal tools is the team dashboard.
+
 # CRM-Tableturnerr
 
 > **AI Context**: A full-stack sales CRM monorepo for restaurant owner outreach, combining cold calling with audio transcription, Instagram DM automation, and lead scraping tools—all backed by a self-hosted PocketBase database.
